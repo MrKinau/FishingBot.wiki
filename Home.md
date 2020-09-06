@@ -28,3 +28,6 @@ See [Troubleshooting](https://github.com/MrKinau/FishingBot/wiki/Troubleshooting
 
 ## Command-Line-Options
 See [Command-Line-Options](https://github.com/MrKinau/FishingBot/wiki/Command-Line-Options)
+
+## Bot-Commands
+See [Commands](https://github.com/MrKinau/FishingBot/wiki#commands)
