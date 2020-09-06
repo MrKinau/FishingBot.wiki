@@ -1,5 +1,5 @@
 ## What exactly is this?
-This is a bot for Minecraft to automate fishing. Technically it's a headless Minecraft Client, so there is no need for a running Minecraft Instance. It is also able to run it completely without any GUI using the `-nogui` option.
+This is a bot for Minecraft to automate fishing. Technically it's a headless Minecraft Client, so there is no need for a running Minecraft Instance. It is also able to run it completely without any GUI using the `-nogui` option (more options [here](https://github.com/MrKinau/FishingBot/wiki/Command-Line-Options)).
 
 ## How do I use the bot?
 1. Download the latest .jar-File ([here](https://github.com/MrKinau/FishingBot/releases)) and save it in an empty folder
@@ -27,4 +27,4 @@ You can even report it in the issues section [here](https://github.com/MrKinau/F
 See [Troubleshooting](https://github.com/MrKinau/FishingBot/wiki/Troubleshooting)
 
 ## Command-Line-Options
-See Command-Line-Options
+See [Command-Line-Options](https://github.com/MrKinau/FishingBot/wiki/Command-Line-Options)
