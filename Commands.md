@@ -1,0 +1,8 @@
+## List of all commands
+You can use commands in the console with /\<command\> or as another player on the server writing "\<bot username\>, \<command\>" (replace \<bot username\> with the account username of your bot).
+
+* `/help` displays the help message
+* `/bye` let the bot disconnect and shutdown
+* `/empty` empties the complete inventory of the bot (except it's fishing rod)
+* `/level` displays the current bots level
+* `/stuck` casts the fishing line again (basically performs a right-click)
