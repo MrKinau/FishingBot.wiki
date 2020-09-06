@@ -24,7 +24,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 You can even report it in the issues section [here](https://github.com/MrKinau/FishingBot/issues) or join the official [Discord](https://discord.gg/hyqQBW).
 
 ## Troubleshooting
-See Troubleshooting
+See [Troubleshooting](https://github.com/MrKinau/FishingBot/wiki/Troubleshooting)
 
 ## Command-Line-Options
 See Command-Line-Options
