@@ -14,7 +14,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 4. The bot should start and all it's console output is visible in the PowerShell-Console
 
 ## How do I connect to Realms?
-1. Setup the bot as described in _How do I use the bot?_
+1. Setup the bot as described in _How do I use the bot?_ ([here](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot))
 2. Accept the ToS for realms (see https://www.minecraft.net/en-us/realms/terms) in the config. Set realm-accept-tos to true
 3. change the realm-id in the config to 0
 4. Start the bot. It should print the possible realms to console and open a window with all possible realms. Copy the ID of the desired realm and set it as realm-id in the config.
