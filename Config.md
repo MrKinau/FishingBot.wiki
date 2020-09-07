@@ -1,4 +1,5 @@
 ## All config properties explained
+The config will generate after the first start of the bot in the directory where it is launched (or specified by Command-Line-Option). It is a JSON-Config named config.json.
 Format: \<key\> - \<possible values\> - explanation
 
 * announces
