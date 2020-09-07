@@ -18,7 +18,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 2. Accept the ToS for realms (see https://www.minecraft.net/en-us/realms/terms) in the config. Set realm-accept-tos to true
 3. change the realm-id in the config to 0
 4. Start the bot. It should print the possible realms to console and open a window with all possible realms. Copy the ID of the desired realm and set it as realm-id in the config.
-5. restart the bot (It might take a bit longer than connecting to a normal server).
+5. Restart the bot (It might take a bit longer than connecting to a normal server).
 
 ## Where can I report a bug or request a feature
 You can even report it in the issues section [here](https://github.com/MrKinau/FishingBot/issues) or join the official [Discord](https://discord.gg/hyqQBW).
