@@ -26,6 +26,9 @@ You can even report it in the issues section [here](https://github.com/MrKinau/F
 ## Troubleshooting
 See [Troubleshooting](https://github.com/MrKinau/FishingBot/wiki/Troubleshooting)
 
+## Config-Options
+See [Config](https://github.com/MrKinau/FishingBot/wiki/config)
+
 ## Command-Line-Options
 See [Command-Line-Options](https://github.com/MrKinau/FishingBot/wiki/Command-Line-Options)
 
