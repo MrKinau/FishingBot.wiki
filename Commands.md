@@ -3,6 +3,6 @@ You can use commands in the console with /\<command\> or as another player on th
 
 * `/help` displays the help message
 * `/bye` let the bot disconnect and shutdown
-* `/empty` empties the complete inventory of the bot (except it's fishing rod)
+* `/empty` empties the complete inventory of the bot (except its fishing rod)
 * `/level` displays the current bots level
 * `/stuck` casts the fishing line again (basically performs a right-click)
