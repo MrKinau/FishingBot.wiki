@@ -31,13 +31,18 @@ Format: \<key\> - \<possible values\> - explanation
   * auto-reconnect - true / false - Auto-Reconnect if bot get kicked, time out, ...
   * auto-disconnect - true / false - The bot automatically disconnects (and can't connect) unless a defined amount of players is reached
   * auto-reconnect-time - \<any number\> - The time (in seconds) the bot waits after kick to reconnect (only usable if auto-reconnect is set to true)
+  * auto-sneak - true / false - Whether or not the bot should sneak
   * auto-command-on-respawn
+    * delay - \<any number\> - the delay between respawn and command execution (in ms)
     * enabled - true / false - Enables an automatic command or text execution on respawn
     * commands - \<List of Text\> - All commands or texts which should be executed after respawning
   * auto-command-before-death
     * enabled - true / false - Enables an automatic command or text execution before dying
     * min-healt-before-death - \<any number\> - specifies which healt state should be interpreted as "before-dying" (e.g. 6 = 3 hearts)
     * commands - \<List of Text\> - All commands or texts which should be executed before dying
+  * auto-quit-before-death
+    * enabled - true / false - The bot automatically disconnects if the health threshold is reached
+    * min-health-before-quit - \<any number\> - The health threshold (see min-healt-before-death)
 * start-text
   * text - \<List of Text\> - Chat messages/commands which should be send at startup
   * enabled - true / false - Enables or disables the start-text
@@ -50,3 +55,5 @@ Format: \<key\> - \<possible values\> - explanation
 * misc
   * prevent-rod-breaking - true / false - If enabled the bot does not use fishing rods with 1 durability
   * stucking-fix-enabled - true / false - Enables or disables the automatic stucking fix (If the bot does not fish anything in while it recasts the rod)
+  * language - \<ALL AVAILABLE LANGUAGES\> - Sets the bots GUI and console output language
+  * gui-console-max-lines - \<any number\> - The maximum of console lines displayed in the GUI
