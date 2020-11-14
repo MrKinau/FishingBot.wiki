@@ -11,6 +11,7 @@ Format: \<key\> - \<possible values\> - explanation
       * web-hook - \<A discord webhook\> - Use this to send all chat messages from the bot to a Discord-WebHook ([How to setup a WebHook](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks))
       * enabled - true / false - Enables or disables the Discord-WebHook
       * announce-type-discord - "ALL" / "ALL_BUT_FISH" / "ONLY_ENCHANTED" / "ONLY_BOOKS" / "NONE" - Set the loot-announce-type in the discord channel
+      * alert-on-level-update - true / false - Sends a message to your discord channel if the bot chnages it's level
       * alert-on-respawn - true / false - Sends a message to your discord channel if the bot respawns
       * alert-on-attack - true / false - Sends a message to your discord channel if the gets attack (including it's current life)
       * ping-on-enchantment
