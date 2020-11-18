@@ -27,7 +27,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 4. The bot should start and all it's console output is visible in the PowerShell-Console
 
 ## Where can I report a bug or request a feature
-You can even report it in the [issues section](https://github.com/MrKinau/FishingBot/issues) or join the official [Discord](https://discord.gg/hyqQBW).
+You can even report it in the [issues section](https://github.com/MrKinau/FishingBot/issues) or join the official [Discord](https://discord.gg/xHpCDYf).
 
 ## Troubleshooting
 See [Troubleshooting](https://github.com/MrKinau/FishingBot/wiki/Troubleshooting)
