@@ -6,3 +6,4 @@ You can use commands in the console with /\<command\> or as another player on th
 * `/empty` empties the complete inventory of the bot (except its fishing rod)
 * `/level` displays the current bots level
 * `/stuck` casts the fishing line again (basically performs a right-click)
+* `/droprods` drops either your current selected rod, all but your selected rod, or all of your rods(can be changed in config.json)
