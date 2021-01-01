@@ -8,6 +8,7 @@ You can use commands in the console with /\<command\> or as another player on th
 * `/stuck` casts the fishing line again (basically performs a right-click)
 * `/droprods` drops either your current selected rod, all but your selected rod, or all of your rods (can be changed in Config)
 * `/look <YAW> <PITCH> [SPEED]` Changes the direction the bot looks to
+* `/summary` dislays a summary of the caught items in the current session and sends it as Discord Embed if Webhook is enabled (NOT AVAILABLE YET)
 
 ### Description of placeholders
 
