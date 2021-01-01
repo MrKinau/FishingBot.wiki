@@ -23,7 +23,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 ## How do I use the bot without GUI? (Windows)
 1. SHIFT + RIGHT CLICK at a free space in the folder where you've downloaded the jar
 2. Click on "open PowerShell window here"
-3. In the upcoming console type `java -jar FishingBot-X.X.X.jar` (replace X.X.X with the correct version)
+3. In the upcoming console type `java -jar FishingBot-X.X.X.jar -nogui` (replace X.X.X with the correct version)
 4. The bot should start and all it's console output is visible in the PowerShell-Console
 
 ## Where can I report a bug or request a feature
