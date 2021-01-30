@@ -44,6 +44,9 @@ Format: \<key\> - \<possible values\> - explanation
   * auto-quit-before-death
     * enabled - true / false - The bot automatically disconnects if the health threshold is reached
     * min-health-before-quit - \<any number\> - The health threshold (see min-healt-before-death)
+  * auto-eject
+    * rules - \<List of Ejectionrules\> - An ejection rule is defined with the attributes: name, ejectionType, direction and allowList. You can use the GUI to create them or expand the templates generated on first startup
+    * enabled - true / false - Enables the specified ejection rules
 * start-text
   * text - \<List of Text\> - Chat messages/commands which should be send at startup
   * enabled - true / false - Enables or disables the start-text
@@ -54,7 +57,9 @@ Format: \<key\> - \<possible values\> - explanation
   * password - \<text\> - The password of the account (ignored in offline-mode)
   * mail - \<text\> - The e-mail-address of the minecraft account. For non-transferred-accounts the username could be used
 * misc
+  * look-speed - \<any number\> - The speed the bot looks at default (e.g. dropping items). Speed is calculated as: How many steps should be done in one tick (50ms)
   * prevent-rod-breaking - true / false - If enabled the bot does not use fishing rods with 1 durability
   * stucking-fix-enabled - true / false - Enables or disables the automatic stucking fix (If the bot does not fish anything in while it recasts the rod)
   * language - \<ALL AVAILABLE LANGUAGES\> - Sets the bots GUI and console output language
   * gui-console-max-lines - \<any number\> - The maximum of console lines displayed in the GUI
+  * disable-rod-checking - true / false - should be only enabled if the bot does not detect the fishing rod in it's inventory
