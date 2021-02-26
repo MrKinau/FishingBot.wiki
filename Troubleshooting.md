@@ -6,3 +6,6 @@ This can have several reasons.
 
 ## Login failed: {"translate":"multiplayer.disconnect.outdated_client","with":["1.16.2"]
 The auto-version-detection might not work for every Minecraft version. You may have to set the default-protocol in the config to the version the server runs on.
+
+## Still having issues?
+If you still have issues with using the bot, you are free to create an [issue](https://github.com/MrKinau/FishingBot/issues) or join my [Discord](https://discord.gg/xHpCDYf)
