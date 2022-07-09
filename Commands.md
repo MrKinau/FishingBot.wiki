@@ -9,6 +9,10 @@ You can use commands in the console with /\<command\> or as another player on th
 * `/droprods` drops either your current selected rod, all but your selected rod, or all of your rods (can be changed in Config)
 * `/look <YAW> <PITCH> [SPEED]` Changes the direction the bot looks to
 * `/summary` dislays a summary of the caught items in the current session and sends it as Discord Embed if Webhook is enabled (NOT AVAILABLE YET)
+* `/clickinv <SLOT> <left/right>` If an inventory is opened (e.g. sever selection) the bot clicks in this inventory on the given slot with the given mouse button
+* `/rightclick [SLOT]` The bot performs a rightclick with it's selected hotbar slot item or with a given one in the hotbar (1-9)
+* `/swap <SLOT 1> <SLOT 2>` Swaps two items in the bot's inventory
+* `/wait [TIME IN SECONDS]` Let the bot wait some time before executing the next command (e.g. can be used in start-actions to have a delay between commands)
 
 ### Description of placeholders
 
