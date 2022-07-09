@@ -16,9 +16,15 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 ## How do I connect to Realms?
 1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot), above
 2. Accept the ToS for realms (see https://www.minecraft.net/en-us/realms/terms) in the config. Set realm-accept-tos to true
-3. change the realm-id in the config to 0
-4. Start the bot. It should print the possible realms to console and open a window with all possible realms. Copy the ID of the desired realm and set it as realm-id in the config.
+3. change the realm-id in the config to 0 (using the Gui you can also tick the checkbox)
+4. Start the bot. It should print the possible realms to console and open a window with all possible realms. Copy the ID of the desired realm and set it as realm-id in the config or just click on the desired realm.
 5. Restart the bot (It might take a bit longer than connecting to a normal server).
+
+## How can I use the Bot with a 3rd party launcher (MultiMC/PolyMC)?
+1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases)
+2. Create a new instance in MultiMC/PolyMC.
+3. Click "Edit Instance" » Select the "Version" tab » "Replace Minecraft.jar" » Select the previously downloaded FishingBot.jar
+4. Launch the instance with any account you've configured in your launcher.
 
 ## How do I use the bot without GUI? (Windows)
 1. SHIFT + RIGHT CLICK at a free space in the folder where you've downloaded the jar
