@@ -3,7 +3,7 @@ The config will generate after the first start of the bot in the directory where
 Format: \<key\> - \<possible values\> - explanation
 
 * announces
-  * announce-lvl-up - true / false - Enables or disablse the announcement of new levels
+  * announce-lvl-up - true / false - Enables or disables the announcement of new levels
   * announce-lvl-up-text - \<text\> - Text of the level-announcement in chat. %lvl% will be replaced with the gained level.
   * announce-type-console - "ALL" / "ALL_BUT_FISH" / "ONLY_ENCHANTED" / "ONLY_BOOKS" / "NONE" - Set the loot-announce-type in the console
   * announce-type-chat - "ALL" / "ALL_BUT_FISH" / "ONLY_ENCHANTED" / "ONLY_BOOKS" / "NONE" - Set the loot-announce-type in the chat
@@ -11,7 +11,7 @@ Format: \<key\> - \<possible values\> - explanation
       * web-hook - \<A discord webhook\> - Use this to send all chat messages from the bot to a Discord-WebHook ([How to setup a WebHook](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks))
       * enabled - true / false - Enables or disables the Discord-WebHook
       * announce-type-discord - "ALL" / "ALL_BUT_FISH" / "ONLY_ENCHANTED" / "ONLY_BOOKS" / "NONE" - Set the loot-announce-type in the discord channel
-      * alert-on-level-update - true / false - Sends a message to your discord channel if the bot chnages it's level
+      * alert-on-level-update - true / false - Sends a message to your discord channel if the bot changes its level
       * alert-on-respawn - true / false - Sends a message to your discord channel if the bot respawns
       * alert-on-attack - true / false - Sends a message to your discord channel if the gets attack (including it's current life)
       * ping-on-enchantment
@@ -39,11 +39,11 @@ Format: \<key\> - \<possible values\> - explanation
     * commands - \<List of Text\> - All commands or texts which should be executed after respawning
   * auto-command-before-death
     * enabled - true / false - Enables an automatic command or text execution before dying
-    * min-healt-before-death - \<any number\> - specifies which healt state should be interpreted as "before-dying" (e.g. 6 = 3 hearts)
+    * min-health-before-death - \<any number\> - specifies which health state should be interpreted as "before-dying" (e.g. 6 = 3 hearts)
     * commands - \<List of Text\> - All commands or texts which should be executed before dying
   * auto-quit-before-death
     * enabled - true / false - The bot automatically disconnects if the health threshold is reached
-    * min-health-before-quit - \<any number\> - The health threshold (see min-healt-before-death)
+    * min-health-before-quit - \<any number\> - The health threshold (see min-health-before-death)
   * auto-eject
     * rules - \<List of Ejectionrules\> - An ejection rule is defined with the attributes: name, ejectionType, direction and allowList. You can use the GUI to create them or expand the templates generated on first startup
     * enabled - true / false - Enables the specified ejection rules
