@@ -4,4 +4,4 @@ These options can be used if you start the bot by console. `java -jar FishingBot
 * `-nogui` disables GUI
 * `-logsdir <dir>` specifies where to save the logs
 * `-config <path_to_config>` specifies the path to the config
-* `-accountfile <path_to_account_file>` specifies the path to the account.json, which contains an accesstoken
+* `-refreshToken <path_to_refreshToken_file>` specifies the path to the refreshToken file
