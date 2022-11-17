@@ -54,8 +54,7 @@ Format: \<key\> - \<possible values\> - explanation
   * log-count - \<any number\> - The number of logs the bot is allowed to generate
   * log-packets - true / false - Enables or disables the packet-log. Only useful for debugging protocol
 * account
-  * password - \<text\> - The password of the account (ignored in offline-mode)
-  * mail - \<text\> - The e-mail-address of the minecraft account. For non-transferred-accounts the username could be used
+  * mail - \<text\> - The offline mode username of the minecraft account
 * misc
   * look-speed - \<any number\> - The speed the bot looks at default (e.g. dropping items). Speed is calculated as: How many steps should be done in one tick (50ms)
   * prevent-rod-breaking - true / false - If enabled the bot does not use fishing rods with 1 durability
