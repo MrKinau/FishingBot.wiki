@@ -3,9 +3,9 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 
 ## How do I use the bot?
 1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases) and save it in an empty folder
-2. Run the bot with Java. (Either double clicking or RIGHT CLICK → Open with... and select something like Java, JRE, JDK) to generate the config.json
-3. Open the `config.json` and modify it as you want (change at least account.mail and account.password to your credentials)
-4. Start again
+2. Run the bot with Java. (Either double clicking or RIGHT CLICK → Open with... and select something like Java, JRE, JDK) to start the application
+3. In the opened window click on Settings and adjust them to your needs (you can set the server you want the bot to connect there)
+4. Close the settings and click on Start and get guided through the authentication process. Once authenticate the bot will connect to the server and start fishing.
 
 ## How do I connect to a server?
 1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot), above
