@@ -7,6 +7,13 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 3. In the opened window click on Settings and adjust them to your needs (you can set the server you want the bot to connect there)
 4. Close the settings and click on Start and get guided through the authentication process. Once authenticate the bot will connect to the server and start fishing.
 
+<details>
+  <summary>Video</summary>
+
+  ![open_fishingbot](https://user-images.githubusercontent.com/13185260/202820491-db22a9f2-1de0-4860-8f36-995cdff8841c.gif)
+</details>
+
+
 ## How do I connect to a server?
 1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot), above
 2. change the server.ip and if needed server.port in the config.json
