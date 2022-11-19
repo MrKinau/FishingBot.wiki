@@ -9,7 +9,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 <details>
   <summary>Video</summary>
 
-  <a href="https://youtu.be/QWlwADfPADQ" target="_blank">![open_fishingbot](https://user-images.githubusercontent.com/13185260/202826067-12738fd5-3fdf-4a8c-8133-d72db25b4cae.gif)</a>
+  <a href="https://youtu.be/Yz4oRZYjm3E" target="_blank">![open_fishingbot](https://user-images.githubusercontent.com/13185260/202826067-12738fd5-3fdf-4a8c-8133-d72db25b4cae.gif)</a>
 
   Click on the Gif to open it on YouTube.
 </details>
