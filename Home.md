@@ -2,15 +2,16 @@
 This is a bot for Minecraft to automate fishing. Technically it's a headless Minecraft Client, so there is no need for a running Minecraft Instance. It is also able to run it completely without any GUI using the `-nogui` option ([more options](https://github.com/MrKinau/FishingBot/wiki/Command-Line-Options)).
 
 ## How do I use the bot?
-1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases) and save it in an empty folder
-2. Run the bot with Java. (Either double clicking or RIGHT CLICK → Open with... and select something like Java, JRE, JDK) to start the application
-3. In the opened window click on Settings and adjust them to your needs (you can set the server you want the bot to connect there)
+1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases) and save it in an empty folder.
+2. Run the bot with Java. (Either double clicking or RIGHT CLICK → Open with... and select something like Java, JRE, JDK) to start the application.
+3. In the opened window click on Settings and adjust them to your needs (you can set the server you want the bot to connect there).
 
 <details>
   <summary>Video</summary>
 
+  <a href="https://youtu.be/QWlwADfPADQ" target="_blank">![open_fishingbot](https://user-images.githubusercontent.com/13185260/202826067-12738fd5-3fdf-4a8c-8133-d72db25b4cae.gif)</a>
+
   Click on the Gif to open it on YouTube.
-  <a href="https://youtube.com/" target="_blank">![open_fishingbot](https://user-images.githubusercontent.com/13185260/202820491-db22a9f2-1de0-4860-8f36-995cdff8841c.gif)</a>
 </details>
 
 ## How do I connect to a server?
@@ -22,21 +23,29 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 <details>
   <summary>Video</summary>
 
+  <a href="https://youtu.be/d0hOMLg5auc" target="_blank">![run_fishingbot](https://user-images.githubusercontent.com/13185260/202826085-f28c5f53-0b97-4649-aa12-caab12e2785f.gif)</a>
 
+  Click on the Gif to open it on YouTube.
 </details>
 
 ## How do I connect to Realms?
-1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot), above
-2. Accept the ToS for realms (see https://www.minecraft.net/en-us/realms/terms) in the config. Set realm-accept-tos to true
-3. change the realm-id in the config to 0 (using the Gui you can also tick the checkbox)
-4. Start the bot. It should print the possible realms to console and open a window with all possible realms. Copy the ID of the desired realm and set it as realm-id in the config or just click on the desired realm.
-5. Restart the bot (It might take a bit longer than connecting to a normal server).
+1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot) above.
+2. In the settings tick the checkbox "Use realms (Select realm at first start)" and accept the Realms ToS by ticking the checkbox "Accept the Realms ToS".
+3. Start the bot. It should display the possible realms in a dialog. Select your desired realm and click "ok". If the realm you want the bot to connect to is not listed make sure the invitation is accepted by the used account.
 
 ## How can I use the bot with a 3rd party launcher (MultiMC/PolyMC)?
-1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases)
+1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases).
 2. Create a new instance in MultiMC/PolyMC.
 3. Click "Edit Instance" » Select the "Version" tab » "Replace Minecraft.jar" » Select the previously downloaded FishingBot.jar
 4. Launch the instance with any account you've configured in your launcher.
+
+<details>
+  <summary>Video</summary>
+
+  <a href="https://youtu.be/-bQ2TwH_XfM" target="_blank">![onesix](https://user-images.githubusercontent.com/13185260/202827205-fa1f6254-9b66-4700-89dd-c43883df5f2f.gif)</a>
+
+  Click on the Gif to open it on YouTube.
+</details>
 
 ## How do I use the bot without GUI? (Windows)
 1. SHIFT + RIGHT CLICK at a free space in the folder where you've downloaded the jar
