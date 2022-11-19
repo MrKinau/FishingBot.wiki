@@ -5,20 +5,25 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases) and save it in an empty folder
 2. Run the bot with Java. (Either double clicking or RIGHT CLICK → Open with... and select something like Java, JRE, JDK) to start the application
 3. In the opened window click on Settings and adjust them to your needs (you can set the server you want the bot to connect there)
-4. Close the settings and click on Start and get guided through the authentication process. Once authenticate the bot will connect to the server and start fishing.
 
 <details>
   <summary>Video</summary>
 
-  ![open_fishingbot](https://user-images.githubusercontent.com/13185260/202820491-db22a9f2-1de0-4860-8f36-995cdff8841c.gif)
+  Click on the Gif to open it on YouTube.
+  <a href="https://youtube.com/" target="_blank">![open_fishingbot](https://user-images.githubusercontent.com/13185260/202820491-db22a9f2-1de0-4860-8f36-995cdff8841c.gif)</a>
 </details>
 
-
 ## How do I connect to a server?
-1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot), above
-2. change the server.ip and if needed server.port in the config.json
-3. if the version can not be detected automatically (i.e. BungeeCord or version detection not working) set the server.default-protocol to you desired version (e.g. 1.16.2)
-4. Start the bot.
+1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot) above.
+2. Adjust the settings to your needs and make sure to set your server address/port.
+3. If the version can not be detected automatically (i.e. BungeeCord or version detection not working) set the "Default MC version" to the version you want the bot to use.
+4. Close the settings, click on Start and get guided through the authentication process. Once authenticate the bot will connect to the server and start fishing.
+
+<details>
+  <summary>Video</summary>
+
+
+</details>
 
 ## How do I connect to Realms?
 1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot), above
