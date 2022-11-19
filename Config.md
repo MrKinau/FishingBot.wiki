@@ -25,7 +25,7 @@ Format: \<key\> - \<possible values\> - explanation
   * ip - \<any IP or domain\> - The IP or Domain of the server the bot should connect to
   * realm-accept-tos - true / false - Accept the Realms [ToS](https://www.minecraft.net/en-us/realms/terms)
   * online-mode - true / false - Use authentication or skip this process (act as cracked account)
-  * realm-id - \<any number\> - The ID of the realm to connect to. For realm connection read: [How do I connect to Realms](https://github.com/MrKinau/FishingBot/wiki#how-do-i-connect-to-realms)
+  * realm-id - \<any number\> - The ID of the realm to connect to. This is filled in by the GUI automatically, if you do not use the GUI use realm-id 0 for listing all realms in the console to get your realm id and -1 to disable realm mode and use server.ip/port to connect
   * spoof-forge - true / false - Tries to spoof forge (WIP, do not use unless you can only connect with forge)
 * auto
   * auto-disconnect-players-threshold - \<any number\> - If this amount of players is reached and auto-disconnect is activated the bot can't connect or will be kicked
