@@ -30,7 +30,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 
 ## How do I connect to Realms?
 1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot) above.
-2. In the settings tick the checkbox "Use realms (Select realm at first start)" and accept the Realms ToS by ticking the checkbox "Accept the Realms ToS".
+2. In the settings tick the checkbox "Use realms (Select realm at first start)" and accept the Realms [ToS](https://www.minecraft.net/en-us/realms/terms) by ticking the checkbox "Accept the Realms ToS".
 3. Start the bot. It should display the possible realms in a dialog. Select your desired realm and click "ok". If the realm you want the bot to connect to is not listed make sure the invitation is accepted by the used account.
 
 ## How can I use the bot with a 3rd party launcher (MultiMC/PolyMC)?
