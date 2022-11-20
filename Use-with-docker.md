@@ -8,10 +8,10 @@ To use the bots docker image you need to complete the following steps:
 
 Hint: To persist your credentials uncomment the line in the volumes section, which will create a folder (fishingbot-data) which contains the config as well as the refreshToken to re-auth, so you don't need to authenticate every time you restart the container.
 
-<details>
-  <summary>Video</summary>
+<br>
+Video (Click on the Gif to open it on YouTube):
 
-  <a href="https://youtu.be/WPeZMMNrhKA" target="_blank">![docker](https://user-images.githubusercontent.com/13185260/202880480-93a6f72a-7034-41b5-997c-e7368729f425.gif)</a>
+<br>
+<br>
 
-  Click on the Gif to open it on YouTube.
-</details>
+<a href="https://youtu.be/WPeZMMNrhKA" target="_blank">![docker](https://user-images.githubusercontent.com/13185260/202880480-93a6f72a-7034-41b5-997c-e7368729f425.gif)</a>
