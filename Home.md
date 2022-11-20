@@ -67,3 +67,6 @@ See [Command-Line-Options](https://github.com/MrKinau/FishingBot/wiki/Command-Li
 
 ## Bot-Commands
 See [Commands](https://github.com/MrKinau/FishingBot/wiki/commands)
+
+## Use the bots docker image
+See [Use with docker](https://github.com/MrKinau/FishingBot/wiki/Use-with-docker)
