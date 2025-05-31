@@ -5,7 +5,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 > [!IMPORTANT]  
 > Oracle ended shipping JavaFX from it's legacy Java 8 builds since March 2025.
 > As this application is built upon JavaFX the GUI won't work if you still use Java 8.
-> Your options:
+> Your options are:
 > 1. Use a somewhat recent Java version (everything above Java 11 should work) (e.g. [Oracle JDK](https://www.oracle.com/java/technologies/downloads/) or [Eclipse Temurin JRE or JDK](https://adoptium.net/temurin/releases/) or [Azul Zulu JRE or JDK](https://www.azul.com/downloads/?package=jre#zulu))
 > 2. If you are dependend to legacy Java 8, you can use [Azul Zulu Java 8 JRE FX](https://www.azul.com/downloads/?version=java-8-lts&package=jre-fx#zulu) which still contains a maintained version of JavaFX within legacy Java 8.
 
