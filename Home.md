@@ -3,7 +3,7 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 
 ## How do I use the bot?
 > [!IMPORTANT]  
-> Oracle ended shipping JavaFX from it's legacy Java 8 builds since March 2025
+> Oracle ended shipping JavaFX from it's legacy Java 8 builds since March 2025.
 > As this application is built upon JavaFX the GUI won't work if you still use Java 8.
 > Your options:
 > 1. Use a somewhat recent Java version (everything above Java 11 should work) (e.g. [Oracle JDK](https://www.oracle.com/java/technologies/downloads/) or [Eclipse Temurin JRE or JDK](https://adoptium.net/temurin/releases/) or [Azul Zulu JRE or JDK](https://www.azul.com/downloads/?package=jre#zulu))
