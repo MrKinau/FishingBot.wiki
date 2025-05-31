@@ -2,6 +2,13 @@
 This is a bot for Minecraft to automate fishing. Technically it's a headless Minecraft Client, so there is no need for a running Minecraft Instance. It is also able to run it completely without any GUI using the `-nogui` option ([more options](https://github.com/MrKinau/FishingBot/wiki/Command-Line-Options)).
 
 ## How do I use the bot?
+> [!IMPORTANT]  
+> Oracle ended shipping JavaFX from it's legacy Java 8 builds since March 2025
+> As this application is built upon JavaFX the GUI won't work if you still use Java 8.
+> Your options:
+> 1. Use a somewhat recent Java version (everything above Java 11 should work) (e.g. [Oracle JDK](https://www.oracle.com/java/technologies/downloads/) or [Eclipse Temurin JRE or JDK](https://adoptium.net/temurin/releases/) or [Azul Zulu JRE or JDK](https://www.azul.com/downloads/?package=jre#zulu))
+> 2. If you are dependend to legacy Java 8, you can use [Azul Zulu Java 8 JRE FX](https://www.azul.com/downloads/?version=java-8-lts&package=jre-fx#zulu) which still contains a maintained version of JavaFX within legacy Java 8.
+
 1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases) and save it in an empty folder.
 2. Run the bot with Java. (Either double clicking or RIGHT CLICK → Open with... and select something like Java, JRE, JDK) to start the application.
 3. In the opened window click on Settings and adjust them to your needs (you can set the server you want the bot to connect there).
