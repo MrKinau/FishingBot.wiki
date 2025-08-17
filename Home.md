@@ -40,6 +40,18 @@ This is a bot for Minecraft to automate fishing. Technically it's a headless Min
 2. In the settings tick the checkbox "Use realms (Select realm at first start)" and accept the Realms [ToS](https://www.minecraft.net/en-us/realms/terms) by ticking the checkbox "Accept the Realms ToS".
 3. Start the bot. It should display the possible realms in a dialog. Select your desired realm and click "ok". If the realm you want the bot to connect to is not listed make sure the invitation is accepted by the used account.
 
+## How do I use the bot in Singleplayer?
+
+If you want to use the bot in Singleplayer it needs to connect to your SP-World as "cracked"-Account using the "Open to LAN"-Feature. Instruction:
+1. Setup the bot as described in [How do I use the bot?](https://github.com/MrKinau/FishingBot/wiki#how-do-i-use-the-bot) above.
+2. Go to `Settings` and set `Account` » `Username (only offline mode)` to some random name like `FishingBot`
+3. Go to `Settings` and set `Server` » `Online mode` to `false` (uncheck it)
+4. Keep the `Server IP` at `127.0.0.1`
+5. Start Minecraft and click on `Open to Lan` and remember the port (which should be displayed in the chat)
+6. Go to `Settings` and set `Server` » `Port` to the number which was displayed in the chat
+7. Close the settings (they save automatically)
+8. Click on `Start`
+
 ## How can I use the bot with a 3rd party launcher (MultiMC/PolyMC/Prism Launcher)?
 1. Download the [latest .jar-File](https://github.com/MrKinau/FishingBot/releases).
 2. Create a new instance in MultiMC/PolyMC/Prism Launcher.
