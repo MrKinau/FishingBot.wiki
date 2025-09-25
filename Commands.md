@@ -13,6 +13,7 @@ You can use commands in the console with /\<command\> or as another player on th
 * `/rightclick [SLOT]` The bot performs a rightclick with it's selected hotbar slot item or with a given one in the hotbar (1-9)
 * `/swap <SLOT 1> <SLOT 2>` Swaps two items in the bot's inventory
 * `/wait [TIME IN SECONDS]` Let the bot wait some time before executing the next command (e.g. can be used in start-actions to have a delay between commands)
+* `/acknowledgecoc [save]` Let the bot acknowledge the server's Code of Conduct (this will only take effect if there is a Code of Conduct, which requires acknowledgement)
 
 ### Description of placeholders
 
